@@ -1,11 +1,16 @@
+# Requirements
+
+1. Xcode, can be installed from within the App Store.
+2. Command line developer tools, can be installed from within Xcode or by running the following command in a terminal: `xcode-select --install`.
+3. [Boost 1.61.0+ (header-only)](http://www.boost.org/), I installed mine by installing [MacPorts](https://www.macports.org/install.php) and running `sudo port install boost` in a terminal.
+
 # Setup the code signing identity
 
-1. Install Xcode from the App Store.
-2. Open the Xcode preferences, go to the “eAccounts” tab and select your Apple ID.
-3. In the lower right corner should be a “View Details…” button. Click it.
-4. Click the “Create” buttons next to “Developer ID Application” and “Developer ID Installer”
-5. Open “Keychain Access” and search for “Mac Developer: <your email>”. Select it and click the little “i” at the bottom of the window.
-6. In the info window scroll all the way down to “Fingerprints” and copy the value next to “SHA1”. We will need it in a moment.
+1. Open the Xcode preferences, go to the “Accounts” tab and select your Apple ID.
+2. In the lower right corner should be a “View Details…” button. Click it.
+3. Click the “Create” buttons next to “Developer ID Application” and “Developer ID Installer”
+4. Open “Keychain Access” and search for “Mac Developer: <your email>”. Select it and click the little “i” at the bottom of the window.
+5. In the info window scroll all the way down to “Fingerprints” and copy the value next to “SHA1”. We will need it in a moment.
 
 # Build
 
