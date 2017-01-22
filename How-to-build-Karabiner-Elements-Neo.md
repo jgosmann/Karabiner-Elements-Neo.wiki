@@ -6,6 +6,8 @@
 
 # Setup the code signing identity
 
+Please clarify: Is this needed? Do you need to be a (paid) macOS developer member? I was not able to do this with my personal account (create “Developer ID Application” and “Developer ID Installer”), also not with my company (iOS) account.
+
 1. Open the Xcode preferences, go to the “Accounts” tab and select your Apple ID.
 2. In the lower right corner should be a “View Details…” button. Click it.
 3. Click the “Create” buttons next to “Developer ID Application” and “Developer ID Installer”
