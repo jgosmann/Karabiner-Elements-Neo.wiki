@@ -2,7 +2,7 @@
 
 1. Xcode, can be installed from within the App Store.
 2. Command line developer tools, can be installed from within Xcode or by running the following command in a terminal: `xcode-select --install`.
-3. [Boost 1.61.0+ (header-only)](http://www.boost.org/), I installed mine by installing [MacPorts](https://www.macports.org/install.php) and running `sudo port install boost` in a terminal.
+3. [Boost 1.61.0+ (header-only)](http://www.boost.org/), I installed mine by installing [MacPorts](https://www.macports.org/install.php) and running `sudo port install boost` in a terminal (equivalently, [Homebrew](http://brew.sh/) has `brew install boost`).
 
 # Setup the code signing identity
 
