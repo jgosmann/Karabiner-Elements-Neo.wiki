@@ -14,7 +14,7 @@ Es kann gut sein, dass die deutschen Menü-Bezeichnungen im Folgenden nicht gena
 1. Öffne die Xcode-Einstellungen, wähle den Reiter „Nutzerkonten“ (*Accounts*) aus und klicke auf deine Apple ID (ggf. über das Plus-Symbol hinzufügen).
 2. Klicke unten rechts auf „Details anschauen“ (*View details…*).
 3. Klicke rechts neben „Mac Development“ auf „Erstellen“ (*Create*).
-4. Öffne das Programm „Keychain Access“ und suche nach dem Zertifikat „Mac Developer: <Deine Emailadresse>“. Wähle es aus und klicke unten in der Statusleiste auf das „i“-Informationssymbol.
+4. Öffne das Programm „Keychain Access“ und suche nach dem Zertifikat „Mac Developer: [Deine Emailadresse]“. Wähle es aus und klicke unten in der Statusleiste auf das „i“-Informationssymbol.
 5. Scrolle im sich öffnenden Informationsfenster ganz nach unten. Unter „Fingerabdrücke“ (*Fingerprints*) befindet sich neben „SHA1“ eine lange Zeichenkette. Lass dieses Fenster am besten geöffnet; in ein paar Schritten wird dieser SHA1-Fingerabdruck benötigt.
 
 # Build
@@ -23,7 +23,7 @@ Es kann gut sein, dass die deutschen Menü-Bezeichnungen im Folgenden nicht gena
 2. Clone Karabiner-Elements-Neo: `git clone https://github.com/jgosmann/Karabiner-Elements-Neo.git`.
 3. `cd Karabiner-Elements-Neo`
 4. Im Ordner `scripts` befinden sich die Dateien `codesign-pkg.sh` und `codesign.sh`. Ersetze in beiden in der dritten Zeile den SHA1-Fingerabdruck mit deinem eigenen: `CODESIGN_IDENTITY='<Dein SHA1-Fingerabdruck ohne Leerzeichen>'`. (Entferne die Leerzeichen, nachdem du ihn hineinkopiert hast.)
-4. Führe den Build-Prozess durch: `make`. Wenn du aufgefordert wirst, “codesign” Zugriff zum Schlusselbund zu geben, klicke auf „Akzeptieren“.
+4. Führe den Build-Prozess durch: `make`. Wenn du aufgefordert wirst, “codesign” Zugriff zum Schlüsselbund zu geben, klicke auf „Akzeptieren“.
 
 Das Endprodukt des Builds ist die Datei `Karabiner-Elements-<version>-neo.dmg`, welche wie üblich einen Installer enthält.
 
