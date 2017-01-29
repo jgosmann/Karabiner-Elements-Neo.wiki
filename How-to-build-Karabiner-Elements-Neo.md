@@ -9,7 +9,7 @@
 1. Open the Xcode preferences, go to the “Accounts” tab and select your Apple ID.
 2. In the lower right corner should be a “View Details…” button. Click it.
 3. Click the “Create” buttons next to “Mac Development”. (Note that you do *not* need a paid Apple Developer account for this.)
-4. Open “Keychain Access” and search for “Mac Developer: <your email>”. Select it and click the little “i” at the bottom of the window.
+4. Open “Keychain Access” and search for “Mac Developer: [your email]”. Select it and click the little “i” at the bottom of the window.
 5. In the info window scroll all the way down to “Fingerprints” and copy the value next to “SHA1”. We will need it in a moment.
 
 # Build
