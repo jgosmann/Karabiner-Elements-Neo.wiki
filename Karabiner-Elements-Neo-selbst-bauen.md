@@ -27,4 +27,4 @@ Es kann gut sein, dass die deutschen Menü-Bezeichnungen im Folgenden nicht gena
 
 Das Endprodukt des Builds ist die Datei `Karabiner-Elements-<version>-neo.dmg`, welche wie üblich einen Installer enthält.
 
-Falls du bereits eine andere Version von Karabiner-Elements installiert hast, deinstalliere diese Version und starte deinen Rechner neu bevor du Karabiner-Elements-Neo installierst. Außerdem sind nach der ersten Installation noch ein paar Konfigurationsschritte nötig; folge dazu [den Anweisungen im README](https://github.com/jgosmann/Karabiner-Elements-Neo/blob/neo2-layer4/README.md#installation). 
+Falls du bereits eine andere Version von Karabiner-Elements installiert hast, deinstalliere diese Version und starte deinen Rechner neu bevor du Karabiner-Elements-Neo installierst. Außerdem sind nach der ersten Installation noch ein paar Konfigurationsschritte nötig; folge dazu [den Anweisungen im README](https://github.com/jgosmann/Karabiner-Elements-Neo/blob/neo2-layer4/README_de.md#installation). 
