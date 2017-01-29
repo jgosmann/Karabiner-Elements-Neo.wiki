@@ -6,7 +6,7 @@ Es kann gut sein, dass die deutschen Menü-Bezeichnungen im Folgenden nicht gena
 # Voraussetzungen
 
 1. Installiere die aktuellste Version von [Xcode](https://developer.apple.com/xcode/) über [den App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12).
-2. Installiere die “Command line developer tools”, entweder über Xcode oder folgenden Terminal-Befehl: `xcode-select --install`.
+2. Installiere die „Command line developer tools“, entweder über Xcode oder folgenden Terminal-Befehl: `xcode-select --install`.
 3. Installiere [Boost 1.61.0+ (header-only)](http://www.boost.org/); dies ist am komfortabelsten über [Homebrew](http://brew.sh/) oder [MacPorts](https://www.macports.org/install.php) möglich (z.B. `brew install boost` bzw. `sudo port install boost`).
 
 # Einrichten der Code-Signing-Identität
