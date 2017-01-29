@@ -6,14 +6,9 @@
 
 # Setup the code signing identity
 
-<!--
-Q: Please clarify: Is this needed? Do you need to be a (paid) macOS developer member? I was not able to do this with my personal account (create “Developer ID Application” and “Developer ID Installer”), also not with my company (iOS) account.
-A: No, you can create a “Mac Development” signing identity free of charge.
--->
-
 1. Open the Xcode preferences, go to the “Accounts” tab and select your Apple ID.
 2. In the lower right corner should be a “View Details…” button. Click it.
-3. Click the “Create” buttons next to “Mac Development”.
+3. Click the “Create” buttons next to “Mac Development”. (Note that you do *not* need a paid Apple Developer account for this.)
 4. Open “Keychain Access” and search for “Mac Developer: <your email>”. Select it and click the little “i” at the bottom of the window.
 5. In the info window scroll all the way down to “Fingerprints” and copy the value next to “SHA1”. We will need it in a moment.
 
