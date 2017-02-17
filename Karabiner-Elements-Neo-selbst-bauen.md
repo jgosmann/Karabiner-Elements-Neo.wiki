@@ -22,7 +22,8 @@ Es kann gut sein, dass die deutschen Menü-Bezeichnungen im Folgenden nicht gena
 1. Öffne des Terminal.
 2. Clone Karabiner-Elements-Neo: `git clone https://github.com/jgosmann/Karabiner-Elements-Neo.git`.
 3. `cd Karabiner-Elements-Neo`
-4. Im Ordner `scripts` befinden sich die Dateien `codesign-pkg.sh` und `codesign.sh`. Ersetze in beiden in der dritten Zeile den SHA1-Fingerabdruck mit deinem eigenen: `CODESIGN_IDENTITY='<Dein SHA1-Fingerabdruck ohne Leerzeichen>'`. (Entferne die Leerzeichen, nachdem du ihn hineinkopiert hast.)
+-> Es wird ein Ordner in deinem Benutzerverzeichnis erstellt, navigiere zu diesem Ordner über den Finder
+4. Im Unterordner `scripts` befinden sich die Dateien `codesign-pkg.sh` und `codesign.sh`. Ersetze in beiden in der dritten Zeile den SHA1-Fingerabdruck mit deinem eigenen: `CODESIGN_IDENTITY='<Dein SHA1-Fingerabdruck ohne Leerzeichen>'`. (Entferne die Leerzeichen, nachdem du ihn hineinkopiert hast.)
 4. Führe den Build-Prozess durch: `make`. Wenn du aufgefordert wirst, “codesign” Zugriff zum Schlüsselbund zu geben, klicke auf „Akzeptieren“.
 
 Das Endprodukt des Builds ist die Datei `Karabiner-Elements-<version>-neo.dmg`, welche wie üblich einen Installer enthält.
