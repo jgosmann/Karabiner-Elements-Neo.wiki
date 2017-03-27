@@ -25,6 +25,8 @@ Es kann gut sein, dass die deutschen Menü-Bezeichnungen im Folgenden nicht gena
 4. Im Unterordner `scripts` befinden sich die Dateien `codesign-pkg.sh` und `codesign.sh`. Ersetze in beiden in der dritten Zeile den SHA1-Fingerabdruck mit deinem eigenen: `CODESIGN_IDENTITY='<Dein SHA1-Fingerabdruck ohne Leerzeichen>'`. (Entferne die Leerzeichen, nachdem du ihn hineinkopiert hast.)
 4. Führe den Build-Prozess durch: `make`. Wenn du aufgefordert wirst, “codesign” Zugriff zum Schlüsselbund zu geben, klicke auf „Akzeptieren“.
 
+(An dieser Stelle kann es zu Hinweisen zu „analyzer issues“ sowie der Meldung „productsign: error: Could not find appropriate signing identity“ kommen. Dies ist an sich kein Grund zur Sorge.)
+
 Das Endprodukt des Builds ist die Datei `Karabiner-Elements-<version>-neo.dmg`, welche wie üblich einen Installer enthält.
 
 Falls du bereits eine andere Version von Karabiner-Elements installiert hast, deinstalliere diese Version und starte deinen Rechner neu bevor du Karabiner-Elements-Neo installierst. Außerdem sind nach der ersten Installation noch ein paar Konfigurationsschritte nötig; folge dazu [den Anweisungen im README](https://github.com/jgosmann/Karabiner-Elements-Neo/blob/neo2-layer4/README_de.md#installation). 
