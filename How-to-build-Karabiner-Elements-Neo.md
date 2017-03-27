@@ -20,4 +20,6 @@
 4. Edit `codesign-pkg.sh` and `codesign.sh` in the `Karabiner-Elements-Neo/scripts` folder. In both files change line three to `CODESIGN_IDENTITY='<your SHA1>'` where `<your SHA1>` is the SHA1 value you copied above without spaces.
 4. Build: `make`. At some point you will get asked multiple times to allow “codesign” access to your keychain. Click “Allow” for all of them.
 
+(At this point you may see warnings regarding “analyzer issues” as well as the message “productsign: error: Could not find appropriate signing identity”. This is normal as long as no other issues occur.)
+
 This should leave a file `Karabiner-Elements-<version>-neo.dmg` in the `Karabiner-Elements-Neo` folder that can be installed as usual. If you already have a Karabiner-Elements version installed, uninstall it first and reboot your Mac before installing another version. After the installation it might be necessary to open Karabiner-Elements once to have it work.
